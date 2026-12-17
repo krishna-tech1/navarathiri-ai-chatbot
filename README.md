@@ -1,70 +1,34 @@
-# navarathiri-ai-chatbot
+# Navarathiri Voice AI
 
-> 🪔 **Navarathiri Voice AI** — A Devotional Sanctum Voice Assistant for Navarathiri 9 Days, Sundarakanda, Ramayana, Mahabharata & Bhagavad Gita with natural Tamil and English Neural AI Speech.
+> A devotional voice assistant for Navarathiri 9 Days, Sundarakanda, Ramayana, Mahabharata, and Bhagavad Gita with natural Tamil and English Neural AI Speech.
 
-Developed by **Muthukrishnan**, dedicated 3rd-year BCA (Bachelor of Computer Applications) student.
+**Live Deployment:** [https://navarathiri-ai-chatbot.vercel.app](https://navarathiri-ai-chatbot.vercel.app)
 
----
+## Features
 
-## ✨ Features
+- **Devotional Sanctum UI**: Garbhagriha-inspired visual design with gold accents, Kolam motifs, and ambient Diya animations.
+- **Tamil & English Neural Voice**: Microsoft Edge Neural TTS (`ta-IN-PallaviNeural`, `ta-IN-ValluvarNeural`, `ta-LK-SaranyaNeural`) with Google TTS fallback.
+- **Interactive Voice Selector**: Switch between voices in real time.
+- **Gemini AI Knowledge Engine**: Multilingual Q&A grounded in Vedic epics and devotional lore.
+- **Unified Vercel Deployment**: Single-deployment `vercel.json` + `api/index.js` serverless setup.
 
-- 🪔 **Devotional Sanctum UI**: Authentic Garbhagriha ambience with antique gold highlights, traditional Kolam motifs, and ambient Diya candle glows.
-- 🎙️ **Studio-Grade Tamil Neural Voice**: Powered by Microsoft Edge Neural Speech (`ta-IN-PallaviNeural`, `ta-IN-ValluvarNeural`, `ta-LK-SaranyaNeural`) for human-like spoken Tamil.
-- 🗣️ **Interactive Voice Selector**: Easily switch between warm female, priest male, and classical traditional voices in real-time.
-- ⚡ **Google Gemini 3.5 AI**: High-speed, accurate multilingual intelligence covering Vedic lore and epics.
-- 🚀 **Unified Single Vercel Deployment**: Pre-configured `vercel.json` and `api/index.js` to deploy both frontend and backend seamlessly under a single URL with zero CORS issues.
+## Tech Stack
 
----
-
-## 🛠️ Tech Stack
-
-- **Frontend**: React 19, Vite, Vanilla CSS (Devotional Design System)
+- **Frontend**: React 19, Vite, CSS3
 - **Backend**: Node.js, Express, Google GenAI SDK
-- **Speech Synthesis**: Microsoft Edge Neural TTS (`msedge-tts`) + Google TTS Fallback
-- **Deployment**: Vercel (Unified Serverless Fullstack)
+- **Speech Synthesis**: `msedge-tts` & Google TTS fallback
+- **Deployment**: Vercel
 
----
+## Getting Started
 
-## 🚀 Getting Started Locally
-
-### 1. Clone the repository
 ```bash
 git clone https://github.com/krishna-tech1/navarathiri-ai-chatbot.git
 cd navarathiri-ai-chatbot
-```
-
-### 2. Install dependencies
-```bash
 npm install
-```
-
-### 3. Setup environment variables
-Create a `.env` file in the project root:
-```env
-GEMINI_API_KEY=your_gemini_api_key_here
-PORT=3001
-```
-
-### 4. Run the project
-```bash
+cp .env.example .env   # add GEMINI_API_KEY
 npm run dev
 ```
-Open [http://localhost:5173](http://localhost:5173) in your browser.
 
----
+## License
 
-## 🌐 Deploy to Vercel (Single Deployment)
-
-1. Push your repository to GitHub.
-2. Go to [vercel.com](https://vercel.com) and import `navarathiri-ai-chatbot`.
-3. Add the environment variable:
-   - `GEMINI_API_KEY`: *(Your Google Gemini API Key)*
-4. Click **Deploy**!
-
----
-
-## 👨‍💻 Creator & Developer
-
-- **Developer**: Muthukrishnan
-- **Course**: Bachelor of Computer Applications (BCA), 3rd Year
-- **Project Focus**: Heritage Technology & Conversational Voice AI
+Licensed under the [MIT License](./LICENSE).
